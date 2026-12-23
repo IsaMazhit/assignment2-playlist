@@ -6,7 +6,7 @@ This is a small music app with three classes: Artist, Song and Playlist. Every s
 
 ## Class diagram
 
-![Class diagram](docs/classes.png)
+![Class diagram](docs/classes)
 
 # 2. How to compile and run
 
@@ -21,7 +21,7 @@ Main output
 
 All tests pass
 
-![Main output](docs/screenshots/mainresult.png)
+![Main output](docs/screenshots/Mainresult.png)
 
 Tests passed
 
