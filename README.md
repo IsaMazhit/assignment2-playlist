@@ -6,7 +6,7 @@ This is a small music app with three classes: Artist, Song and Playlist. Every s
 
 ## Class diagram
 
-![Class diagram](docs/classes)
+![Class diagram](docs/classes.png)
 
 # 2. How to compile and run
 
